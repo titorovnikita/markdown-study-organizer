@@ -1,5 +1,10 @@
 # Markdown Study Organizer (`markdown-study-organizer`)
 
+![Python](https://img.shields.io/badge/python-3.8%2B-blue?logo=python&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/titorovnikita/markdown-study-organizer/blob/main/LICENSE)
+[![GitHub issues](https://img.shields.io/github/issues/titorovnikita/markdown-study-organizer)](https://github.com/titorovnikita/markdown-study-organizer/issues)
+![Zero Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
+
 A lightweight, zero-dependency Python CLI tool that transforms messy lecture notes, meeting transcripts, or raw text files into cleanly structured Markdown documents with an auto-generated Table of Contents, extracted action items, and keyword tags.
 
 ## Features
